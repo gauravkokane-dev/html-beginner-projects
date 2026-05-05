@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=\, initial-scale=1.0">
+    <title>User Registration Form</title>
+    <link rel="stylesheet"  href="form.css">
+</head>
+<body>
+    <div class="form-container">
+    <h2> Register here</h2>
+    <form>
+        <label>Name :</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <label>Email :</label>
+        <input type="email" placeholder="Enter your email" required>
+
+        <label>Password :</label>
+        <input type="password" placeholder="Enter your password" required>
+
+        <div class="gender">
+            <label>Gender : </label></br>
+            <input type="radio" name="gender">Male
+            <input type="radio" name="gender">Female
+
+        </div>
+        <label>Courses :</label>
+        <select>
+            <option>HTML</option>
+            <option>CSS</option>
+            <option>JavaScript</option>
+            <option>React</option>
+        </select>
+        <div class="term">
+            <input type="checkbox"> I agree to terms &  conditions
+        </div><br>
+        <button type="submit">Regiser</button>
+    </form>
+    </div>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+    <header>
+        <h1> Studetn Registration Form</h1>
+        <p> Please Fill in your deatils below</p>
+        <hr>
+    </header>
+
+    <!-- form -->
+
+    <form action="/submit" method="post">
+        <label for="name"><b>Full Name</b></label><br>
+        <input type="text" id="name" name="name" palceholder="Enter your full name">
+        <br><br>
+         <label for="email"><b>email</b></label><br>
+        <input type="email;" id="email" name="email" palceholder="Enter your Email">
+        <br><br>
+         <label for="password"><b>Password:</b></label><br>
+        <input type="password" id="password" name="password" placeholder="Enter password" required>
+
+        <br><br>
+
+        <!-- Gender -->
+        <label><b>Gender:</b></label><br>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <!-- Course -->
+        <label for="course"><b>Select Course:</b></label><br>
+
+        <select id="course" name="course">
+            <option value="html">HTML</option>
+            <option value="css">CSS</option>
+            <option value="javascript">JavaScript</option>
+            <option value="react">React</option>
+        </select>
+
+        <br><br>
+
+        <!-- Checkbox -->
+        <input type="checkbox" id="terms" name="terms" required>
+        <label for="terms">I agree to the terms and conditions</label>
+
+        <br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Register">
+
+    </form>
+
+    <hr>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Student Registration Portal</p>
+    </footer>
+    </form>
+</body>
+</html>
